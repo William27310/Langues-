@@ -1,10 +1,13 @@
 import Button from "../../components/Button";
+import Navbar from "../../components/header/Navbar";
 import { Link } from "react-router-dom";
 
 
 export default function Langues() {
     return (
         <div>
+
+<Navbar />
 
             <h1 className="ml-5 mt-20 font-bold text-xl underline">Langues :</h1>
 
@@ -18,9 +21,7 @@ export default function Langues() {
                     </Link>
 
 
-                    <Link to="/angleterre">
-                        <img className="rounded-lg h-20 object-scale-down" src="./flags/angleterre.png" alt="England Flag" />
-                    </Link>
+                    <img className="rounded-lg h-20 object-scale-down" src="./flags/angleterre.png" alt="" />
 
                 </div>
 
